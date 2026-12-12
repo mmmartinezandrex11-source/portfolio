@@ -17,15 +17,8 @@
 /build
 
 # misc
-*.pem
-*.sw[a-z]
-.idea
-.vscode
-.AppleDouble
 .DS_Store
-.LSOverride
-._*
-Icon[\r]
+*.pem
 
 # debug
 npm-debug.log*
