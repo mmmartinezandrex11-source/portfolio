@@ -17,7 +17,8 @@ const skills = ["Python", "Raspberry Pi", "React", "Next.js", "Tailwind CSS", "M
 
 export default function HomeContent() {
   const es = useLanguage().language === "es";
-  const localizedExperiences = experiences.map((item, i) => ({ ...item, jobTitle: es ? ["Traductor", "Empleado estudiantil · Operaciones de correo", "Voluntario · Perú"][i] : item.jobTitle }));
+  const localizedExperiences = experiences.map((item, i) => ({ ...item, jobTitle: es ? ["Traductor", "Empleado estudiantil · Operaciones de correo", "Voluntario · Perú"][i] : item.jobTitle, organization: es && i === 2 ? "Servicio comunitario" : item.organization }));
+  const localizedSkills = skills.map((name) => es && name === "English & Spanish" ? "Inglés y español" : name);
   return (
     <main className="mx-auto grid w-full max-w-[1100px] grid-cols-1 gap-12 px-5 pb-16 pt-3 sm:px-8 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-14 lg:px-10">
       <section className="min-w-0" aria-labelledby="intro-title">
@@ -46,7 +47,7 @@ export default function HomeContent() {
       <aside className="min-w-0 space-y-5" aria-label={es ? "Detalles del portafolio" : "Portfolio details"}>
         <CurrentFocusWidget title={es ? "En qué estoy" : "What I’m doing"} content={es ? "Estudio ingeniería de software en Ensign College y desarrollo habilidades prácticas con cursos, proyectos y trabajo en equipo." : "Studying software engineering at Ensign College and building practical skills through coursework, projects, and teamwork."} link="/projects" />
         <WorkWidget title={es ? "Experiencia" : "Experience"} content={es ? "Experiencias de servicio, traducción y comunidad que me han ayudado a crecer." : "Service, translation, and community roles that have helped me grow."} experiences={localizedExperiences} />
-        <SkillsWidget title={es ? "Habilidades" : "Skills"} content={es ? "Herramientas y fortalezas que desarrollo con mis estudios y proyectos." : "Tools and strengths I am developing through school and projects."} skills={skills} />
+        <SkillsWidget title={es ? "Habilidades" : "Skills"} content={es ? "Herramientas y fortalezas que desarrollo con mis estudios y proyectos." : "Tools and strengths I am developing through school and projects."} skills={localizedSkills} />
       </aside>
     </main>
   );

@@ -1,6 +1,10 @@
-export default function WorkTimeline({ experiences, limit }) {
-  const items = limit ? experiences.slice(0, limit) : experiences;
+"use client";
 
+import { useLanguage } from "./LanguageContext";
+
+export default function WorkTimeline({ experiences, limit }) {
+  const es = useLanguage().language === "es";
+  const items = limit ? experiences.slice(0, limit) : experiences;
   return (
     <ol className="relative ml-2 space-y-8 border-l-2 border-zinc-200 pl-8 dark:border-white/10" data-testid="workTimeline">
       {items.map((experience, index) => (
@@ -9,7 +13,7 @@ export default function WorkTimeline({ experiences, limit }) {
             <p className="text-xs font-medium uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
               {experience.startYear && <time dateTime={experience.startYear}>{experience.startYear}</time>}
               {experience.startYear && experience.endYear && " – "}
-              {experience.endYear === "current" ? "Present" : experience.endYear && <time dateTime={experience.endYear}>{experience.endYear}</time>}
+              {experience.endYear === "current" ? (es ? "Presente" : "Present") : experience.endYear && <time dateTime={experience.endYear}>{experience.endYear}</time>}
             </p>
           )}
           <div className="mt-2">
