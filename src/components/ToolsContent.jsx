@@ -4,11 +4,16 @@ import { useLanguage } from "./LanguageContext";
 
 const categories = [
   { name: "Development", nameEs: "Desarrollo", items: [
-    { name: "Python", icon: "python" }, { name: "HTML5", icon: "html5" }, { name: "JavaScript", icon: "javascript" }, { name: "React", icon: "react" }, { name: "Next.js", icon: "nextdotjs" }, { name: "Tailwind CSS", icon: "tailwindcss" }, { name: "GitHub", icon: "github" }, { name: "CSS", mark: "CSS", color: "#663399" },
+    { name: "Python", icon: "python" }, { name: "HTML5", icon: "html5" }, { name: "JavaScript", icon: "javascript" }, { name: "React", icon: "react" }, { name: "Next.js", icon: "nextdotjs" }, { name: "Tailwind CSS", icon: "tailwindcss" }, { name: "Git", icon: "git" }, { name: "GitHub", icon: "github" }, { name: "CSS", mark: "CSS", color: "#663399" },
+  ]},
+  { name: "Cybersecurity & operations", nameEs: "Ciberseguridad y operaciones", items: [
+    { name: "CyberForce 2026", nameEs: "CyberForce 2026", mark: "CF", color: "#0F766E" },
+    { name: "Email server operations", nameEs: "Operaciones de servidor de correo", mark: "@", color: "#2563EB" },
+    { name: "Cyber forensics", nameEs: "Análisis forense digital", mark: "DF", color: "#7C3AED" },
   ]},
   { name: "Hardware", nameEs: "Hardware", items: [{ name: "Raspberry Pi", icon: "raspberrypi" }] },
   { name: "Design & productivity", nameEs: "Diseño y productividad", items: [
-    { name: "Whimsical", mark: "W", color: "#6B4EFF" }, { name: "Microsoft Word", mark: "W", color: "#185ABD" }, { name: "PowerPoint", mark: "P", color: "#C43E1C" },
+    { name: "Whimsical", mark: "W", color: "#6B4EFF" }, { name: "Microsoft Word", mark: "W", color: "#185ABD" }, { name: "PowerPoint", mark: "P", color: "#C43E1C" }, { name: "Excel Associate", nameEs: "Excel Associate", mark: "X", color: "#107C41" },
   ]},
   { name: "Languages", nameEs: "Idiomas", items: [
     { name: "English", nameEs: "Inglés", mark: "EN", color: "#0F766E" }, { name: "Spanish", nameEs: "Español", mark: "ES", color: "#B45309" },

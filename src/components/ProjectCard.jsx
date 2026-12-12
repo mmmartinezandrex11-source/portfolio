@@ -4,7 +4,7 @@ export default function ProjectCard({ logo, name, content, link, linkLabel = "Vi
       {logo && <img className="project-logo" src={logo} alt="" />}
       <h2 className="project-title" data-testid="projectCardName">{name}</h2>
       <p className="article-body" data-testid="projectCardContent">{content}</p>
-      <a className="article-link" href={link} target="_blank" rel="noreferrer" data-testid="projectCardLink">{linkLabel} →</a>
+      {link && <a className="article-link" href={link} target="_blank" rel="noreferrer" data-testid="projectCardLink">{linkLabel} →</a>}
     </article>
   );
 }
